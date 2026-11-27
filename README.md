@@ -19,4 +19,6 @@ Rscript 02_volcano_deg.R
 
 Need the pathway enrichment dotplot, multivariable clinical regression forest plot, multi-group violin + boxplot + jitter with Wilcoxon brackets, and clustered correlation heatmap?
 
-Get the complete **Alcyone R / ggplot2 Biomedical Figure Kit** at: https://alcyonecraft.gumroad.com/l/r-biomed-figure-kit (use code `LAUNCH20` at checkout for an extra 20% off).
+- **Alcyone R / ggplot2 Biomedical Figure Kit**: https://alcyonecraft.gumroad.com/l/r-biomed-figure-kit?utm_source=github&utm_medium=readme&utm_campaign=a4_starter
+- **All Alcyone Research Suites**: https://alcyonecraft.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=a4_storefront
+- Use code **`LAUNCH20`** at checkout for an extra **20% off**.
