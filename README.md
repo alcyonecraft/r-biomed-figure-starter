@@ -2,6 +2,12 @@
 
 Restrained, print-calibrated `ggplot2` starter templates for clinical survival and bioinformatics differential expression—zero brittle wrapper dependencies (`ggplot2` + `survival` + `grid` only).
 
+## Rendered Examples
+
+| Kaplan-Meier + Aligned Risk Table | DEG Volcano (Non-Overlapping Callouts) |
+| --- | --- |
+| ![Kaplan-Meier Risk Table](examples/01_kaplan_meier_risktable.png) | ![DEG Volcano](examples/02_volcano_deg.png) |
+
 ## Included in This Free Starter
 
 - `R/alcyone_theme.R` — Soft-Academic Dual-Tone palette, sans-serif >= 7 pt print calibration, and 400 dpi PNG + vector PDF exporter.
@@ -20,5 +26,6 @@ Rscript 02_volcano_deg.R
 Need the pathway enrichment dotplot, multivariable clinical regression forest plot, multi-group violin + boxplot + jitter with Wilcoxon brackets, and clustered correlation heatmap?
 
 - **Alcyone R / ggplot2 Biomedical Figure Kit**: https://alcyonecraft.gumroad.com/l/r-biomed-figure-kit?utm_source=github&utm_medium=readme&utm_campaign=a4_starter
+- **Alcyone Complete Researcher Suite (5-in-1 Bundle)**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a4_bundle
 - **All Alcyone Research Suites**: https://alcyonecraft.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=a4_storefront
 - Use code **`LAUNCH20`** at checkout for an extra **20% off**.
