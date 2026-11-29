@@ -1,0 +1,19 @@
+{
+  "title": "Alcyone R / ggplot2 Biomedical Figure Starter: Kaplan-Meier and DEG Volcano Templates",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Dependency-light R templates (ggplot2, survival, grid, scales) for pixel-aligned Kaplan-Meier risk tables and non-overlapping DEG volcano plots calibrated for two-column medical journals. More tools: https://alcyonecraft.pages.dev/",
+  "keywords": [
+    "r",
+    "ggplot2",
+    "bioinformatics",
+    "survival-analysis",
+    "biomedical-visualization"
+  ],
+  "creators": [
+    {
+      "name": "Alcyone",
+      "affiliation": "Alcyone Research Craft"
+    }
+  ]
+}
