@@ -1,5 +1,7 @@
 # Alcyone R / ggplot2 Biomedical Figure Starter (Free MIT Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644463.svg)](https://doi.org/10.5281/zenodo.24644463)
+
 Restrained, print-calibrated `ggplot2` starter templates for clinical survival and bioinformatics differential expression—zero brittle wrapper dependencies (`ggplot2` + `survival` + `grid` only).
 
 ## Rendered Examples
